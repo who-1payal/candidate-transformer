@@ -1,0 +1,36 @@
+{
+    "full_name": "John Doe",
+    "primary_email": "john.doe@gmail.com",
+    "primary_phone": "+919876543210",
+    "skills": [
+        {
+            "name": "Python",
+            "confidence": 0.9,
+            "sources": [
+                "Normalized"
+            ]
+        },
+        {
+            "name": "SQL",
+            "confidence": 0.9,
+            "sources": [
+                "Normalized"
+            ]
+        },
+        {
+            "name": "Machine Learning",
+            "confidence": 0.9,
+            "sources": [
+                "Normalized"
+            ]
+        },
+        {
+            "name": "Data Analysis",
+            "confidence": 0.9,
+            "sources": [
+                "Normalized"
+            ]
+        }
+    ],
+    "overall_confidence": 0.93
+}
